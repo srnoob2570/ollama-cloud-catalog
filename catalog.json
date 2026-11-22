@@ -443,6 +443,38 @@
           ]
         }
       },
+      "hy4": {
+        "attachment": true,
+        "id": "hy4",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Hy4",
+        "reasoning": true,
+        "release_date": "2026-11-19",
+        "tool_call": true,
+        "x_ollama": {
+          "ollama_family": "hy_v4_vl",
+          "parameter_count": 774434002142,
+          "quantization": "BF16",
+          "reasoning_options": [
+            "low",
+            "medium",
+            "high",
+            "max"
+          ]
+        }
+      },
       "inkling-2-small": {
         "attachment": true,
         "cost": {
@@ -952,8 +984,8 @@
     "npm": "@ai-sdk/openai-compatible"
   },
   "x_ollama": {
-    "generated_at": "2026-11-18T07:20:44.126Z",
-    "models_hash": "8efaaea3e43d24885d08852edeb1d7335c6fffde4c24b90b314b267a11d74a10",
+    "generated_at": "2026-11-22T02:50:02.843Z",
+    "models_hash": "f4659e5e138287f821dc2e60a094c8e43537ea244fb0e9c88a634e8f2e31ef00",
     "sources": {
       "models": "https://ollama.com/v1/models",
       "show": "https://ollama.com/api/show"

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/srnoob2570/ollama-cloud-catalog/main/schemas/pricing.schema.json",
-  "generated_at": "2026-11-18T07:20:51.738Z",
+  "generated_at": "2026-11-22T02:50:09.809Z",
   "models": {
     "beam": {
       "cache_read": 0.015,
@@ -56,6 +56,11 @@
       "cache_read": 0.035,
       "input": 0.07,
       "output": 0.3
+    },
+    "hy4": {
+      "cache_read": 0.042,
+      "input": 0.834,
+      "output": 2.501
     },
     "inkling-2-small": {
       "cache_read": 0.03,

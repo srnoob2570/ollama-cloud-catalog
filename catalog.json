@@ -450,6 +450,7 @@
           "input": 0.834,
           "output": 2.501
         },
+        "description": "A next-generation multimodal productivity model with significantly enhanced Agent and complex task execution capabilities.",
         "id": "hy4",
         "limit": {
           "context": 1048576,
@@ -467,6 +468,7 @@
         "name": "Hy4",
         "reasoning": true,
         "release_date": "2026-11-19",
+        "temperature": true,
         "tool_call": true,
         "x_ollama": {
           "ollama_family": "hy_v4_vl",
@@ -989,7 +991,7 @@
     "npm": "@ai-sdk/openai-compatible"
   },
   "x_ollama": {
-    "generated_at": "2026-11-22T02:50:02.843Z",
+    "generated_at": "2026-11-23T05:00:06.087Z",
     "models_hash": "f4659e5e138287f821dc2e60a094c8e43537ea244fb0e9c88a634e8f2e31ef00",
     "sources": {
       "models": "https://ollama.com/v1/models",

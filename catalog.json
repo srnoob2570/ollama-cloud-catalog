@@ -606,7 +606,7 @@
           "input": 3,
           "output": 15
         },
-        "description": "Multimodal Kimi model with 1M context and toggleable max-effort thinking for long-horizon agent work",
+        "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
         "id": "kimi-k3",
         "limit": {
           "context": 1048576,
@@ -991,7 +991,7 @@
     "npm": "@ai-sdk/openai-compatible"
   },
   "x_ollama": {
-    "generated_at": "2026-11-23T05:00:06.087Z",
+    "generated_at": "2026-11-30T05:00:05.459Z",
     "models_hash": "f4659e5e138287f821dc2e60a094c8e43537ea244fb0e9c88a634e8f2e31ef00",
     "sources": {
       "models": "https://ollama.com/v1/models",

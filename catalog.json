@@ -215,6 +215,11 @@
       },
       "ergo": {
         "attachment": false,
+        "cost": {
+          "cache_read": 0.033,
+          "input": 1.1,
+          "output": 3.3
+        },
         "id": "ergo",
         "limit": {
           "context": 1048576,

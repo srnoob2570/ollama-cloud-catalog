@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/srnoob2570/ollama-cloud-catalog/main/schemas/pricing.schema.json",
-  "generated_at": "2026-12-03T00:20:12.233Z",
+  "generated_at": "2026-12-03T23:10:11.483Z",
   "models": {
     "beam": {
       "cache_read": 0.015,
@@ -26,6 +26,11 @@
       "cache_read": 0.006,
       "input": 0.3,
       "output": 1.2
+    },
+    "ergo": {
+      "cache_read": 0.033,
+      "input": 1.1,
+      "output": 3.3
     },
     "gemma4:31b": {
       "cache_read": 0.05,

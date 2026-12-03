@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/srnoob2570/ollama-cloud-catalog/main/schemas/pricing.schema.json",
-  "generated_at": "2026-11-22T02:50:09.809Z",
+  "generated_at": "2026-12-03T00:20:12.233Z",
   "models": {
     "beam": {
       "cache_read": 0.015,
@@ -46,6 +46,11 @@
       "cache_read": 0.03,
       "input": 0.15,
       "output": 0.5
+    },
+    "glm-5.4": {
+      "cache_read": 0.26,
+      "input": 1.4,
+      "output": 4.4
     },
     "gpt-oss:120b": {
       "cache_read": 0.014,

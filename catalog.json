@@ -213,6 +213,37 @@
           ]
         }
       },
+      "ergo": {
+        "attachment": false,
+        "id": "ergo",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Ergo",
+        "reasoning": true,
+        "release_date": "2026-12-01",
+        "tool_call": true,
+        "x_ollama": {
+          "ollama_family": "ergo",
+          "parameter_count": 1100000000000,
+          "quantization": "MXFP4",
+          "reasoning_options": [
+            "low",
+            "medium",
+            "high",
+            "max"
+          ]
+        }
+      },
       "gemma4:31b": {
         "attachment": true,
         "cost": {
@@ -374,6 +405,7 @@
           "input": 1.4,
           "output": 4.4
         },
+        "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
         "id": "glm-5.4",
         "limit": {
           "context": 1048576,
@@ -391,6 +423,7 @@
         "name": "GLM 5.4",
         "reasoning": true,
         "release_date": "2026-12-01",
+        "temperature": true,
         "tool_call": true,
         "x_ollama": {
           "ollama_family": "unknown",
@@ -1028,8 +1061,8 @@
     "npm": "@ai-sdk/openai-compatible"
   },
   "x_ollama": {
-    "generated_at": "2026-12-03T00:20:04.736Z",
-    "models_hash": "6259a665227c37f688a6d2b569aa9ebdada26079a885a98ba8fc64aff89eddfc",
+    "generated_at": "2026-12-03T23:10:03.987Z",
+    "models_hash": "41187181030df0a5c2e5b8d75dd41582ddf0b11d5d6f7ef1790258c9df9dc8e4",
     "sources": {
       "models": "https://ollama.com/v1/models",
       "show": "https://ollama.com/api/show"

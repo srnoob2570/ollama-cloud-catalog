@@ -367,6 +367,38 @@
           ]
         }
       },
+      "glm-5.4": {
+        "attachment": true,
+        "id": "glm-5.4",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM 5.4",
+        "reasoning": true,
+        "release_date": "2026-12-01",
+        "tool_call": true,
+        "x_ollama": {
+          "ollama_family": "unknown",
+          "parameter_count": 744000000000,
+          "quantization": "FP8",
+          "reasoning_options": [
+            "low",
+            "medium",
+            "high",
+            "max"
+          ]
+        }
+      },
       "gpt-oss:120b": {
         "attachment": false,
         "cost": {
@@ -991,8 +1023,8 @@
     "npm": "@ai-sdk/openai-compatible"
   },
   "x_ollama": {
-    "generated_at": "2026-11-30T05:00:05.459Z",
-    "models_hash": "f4659e5e138287f821dc2e60a094c8e43537ea244fb0e9c88a634e8f2e31ef00",
+    "generated_at": "2026-12-03T00:20:04.736Z",
+    "models_hash": "6259a665227c37f688a6d2b569aa9ebdada26079a885a98ba8fc64aff89eddfc",
     "sources": {
       "models": "https://ollama.com/v1/models",
       "show": "https://ollama.com/api/show"

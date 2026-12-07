@@ -220,6 +220,7 @@
           "input": 1.1,
           "output": 3.3
         },
+        "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
         "id": "ergo",
         "limit": {
           "context": 1048576,
@@ -236,6 +237,7 @@
         "name": "Ergo",
         "reasoning": true,
         "release_date": "2026-12-01",
+        "temperature": false,
         "tool_call": true,
         "x_ollama": {
           "ollama_family": "ergo",
@@ -1066,7 +1068,7 @@
     "npm": "@ai-sdk/openai-compatible"
   },
   "x_ollama": {
-    "generated_at": "2026-12-03T23:10:03.987Z",
+    "generated_at": "2026-12-07T05:00:05.439Z",
     "models_hash": "41187181030df0a5c2e5b8d75dd41582ddf0b11d5d6f7ef1790258c9df9dc8e4",
     "sources": {
       "models": "https://ollama.com/v1/models",
